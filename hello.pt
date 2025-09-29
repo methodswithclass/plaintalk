@@ -1,0 +1,4 @@
+# hello.pt
+say "Hello, world"
+say "PlainTalk is readable"
+exit 0
